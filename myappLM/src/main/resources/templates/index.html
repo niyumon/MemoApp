@@ -1,0 +1,58 @@
+<!doctype html>
+<html xmlns:th="http://www.thymeleaf.org" lang="ja">
+	<head>
+		<meta charset="UTF-8">
+		<title>LifeMaterial</title>
+	</head>
+	<body>
+		<!--
+		material
+		↓
+		substance
+		↓
+		stuff
+		↓
+		component / part
+		↓
+		thing
+		↓
+		object
+		↓
+		artifact
+		↓
+		entity
+		
+		アイデアを粒子の大きさに例えて結実まで迎えられたらいいなとか。
+		別に綺麗な石や砂なら飾ったっていいよなとか
+		材料入れとか
+		道具箱とこ
+		飾り器とか
+		棚とか
+		用意したら楽しそうなのが案外あるな
+		とにかく今はMaterialを自室の箱に放り込むだけ
+		-->
+		<h1>LifeMaterial</h1>
+		
+		<form action="/material" method="post">						<!--ここから先はフォームアクションで　コントローラにたいしてのアクションをポストとするってことか？-->
+
+			<textarea rows="10" cols="60"
+				placeholder="ノートにしちゃテキストボックスすぎるので後々改良"
+				name="text"></textarea>
+				<button>放り込む</button>									<!--ボタンでこのアクションが発動-->
+		</form>
+		
+		<h2>MyRoom</h2>
+		<!--
+			ここは自室
+			作業しても良いし
+			飾っても良い
+			そういうのを一人ひとり決めることが出来るのがいいんじゃないかな
+			おれは自室を遊ぶ場所や休む場所だと思っているし
+			一方でギターを練習するのも自室だ
+			これは単に遊んでいるだけかと言うとそうだがそうでもない
+			こういうのを決めていければいい
+		-->
+		
+	</body>
+</html>
+		
